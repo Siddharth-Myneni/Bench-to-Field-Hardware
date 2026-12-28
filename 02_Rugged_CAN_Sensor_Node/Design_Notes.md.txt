@@ -1,0 +1,6 @@
+# D2D-02 Design Notes
+
+- **Scope:** Manual schematic capture, 2-layer 1 oz layout, DRC verification, and Gerber/3D documentation only.
+- **Floorplan:** Power entry left (`J1`, `C5`), MCU header bottom (`J3`), transceiver top-left (`U1`, `C1`, `R4`), AFE center (`U2`, `C2`, `R2`, `R3`, `C3`, `C4`, `D2`), bus protection and termination right (`D1`, `R1`, `J4`, `J2`).
+- **Clearance & DRC:** Held `0.25 mm` minimum clearance; resolved `U2` pad-to-pad clearance errors by standardizing on `SOIC-8`.
+- **Thermal & Copper Pours:** `B.Cu` ground plane uses 4-spoke thermal relief (`0.35 mm` spokes, `0.25 mm` gap) for solderability; `F.Cu` rule area limits pour coupling near sensitive AFE and bus traces.
